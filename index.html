@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telemonitoring &amp; Remote Patient Monitoring in COPD — Evidence-Based Knowledge Summary</title>
+<link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.min.css" rel="stylesheet" type="text/css" />
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+  body { font-family: 'Inter', sans-serif; }
+  .gradient-header { background: linear-gradient(135deg, #1e3a5f 0%, #2d6a9f 50%, #4a90d9 100%); }
+  .card-hover:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.12); }
+  .card-hover { transition: all 0.3s ease; }
+  .stat-card { background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border-left: 4px solid #2563eb; }
+  .warning-card { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border-left: 4px solid #d97706; }
+  .success-card { background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); border-left: 4px solid #16a34a; }
+  .danger-card { background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%); border-left: 4px solid #dc2626; }
+  .timeline-line { border-left: 3px solid #2563eb; }
+  .toc-link { transition: all 0.2s; }
+  .toc-link:hover { color: #2563eb; padding-left: 8px; }
+  table { border-collapse: collapse; }
+  th { position: sticky; top: 0; z-index: 10; }
+  .badge-positive { background-color: #dcfce7; color: #166534; }
+  .badge-neutral { background-color: #fef9c3; color: #854d0e; }
+  .badge-negative { background-color: #fee2e2; color: #991b1b; }
+  .ref-tag { font-size: 0.7rem; padding: 1px 6px; border-radius: 9999px; background: #e0e7ff; color: #3730a3; white-space: nowrap; }
+  @media print { .no-print { display: none; } }
+</style>
+</head>
+<body class="bg-gray-50">
+
+<!-- HEADER -->
+<header class="gradient-header text-white py-12 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="flex items-center gap-3 mb-4">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+      <h1 class="text-3xl md:text-4xl font-bold">Telemonitoring &amp; Remote Patient Monitoring in COPD</h1>
+    </div>
+    <p class="text-lg opacity-90 max-w-4xl">Comprehensive evidence-based knowledge summary synthesized from <strong>27 peer-reviewed studies</strong> including Cochrane reviews, meta-analyses, RCTs, and observational studies.</p>
+    <p class="text-sm opacity-70 mt-3">Generated: March 2026 · Sources: Disease/COPD library</p>
+  </div>
+</header>
+
+<!-- TABLE OF CONTENTS -->
+<nav class="max-w-6xl mx-auto my-8 px-6 no-print">
+  <div class="bg-white rounded-xl shadow-sm p-6 border">
+    <h2 class="text-lg font-bold text-gray-800 mb-4">📋 Table of Contents</h2>
+    <div class="grid md:grid-cols-2 gap-2 text-sm">
+      <a href="#benefits" class="toc-link text-blue-700 hover:underline">1. Benefits of Telemonitoring in COPD</a>
+      <a href="#prediction" class="toc-link text-blue-700 hover:underline">5. Exacerbation Prediction — How Many Days Early?</a>
+      <a href="#patients" class="toc-link text-blue-700 hover:underline">2. Which Patients Benefit Most?</a>
+      <a href="#parameters" class="toc-link text-blue-700 hover:underline">6. What Must Be Monitored?</a>
+      <a href="#inclusion" class="toc-link text-blue-700 hover:underline">3. Inclusion &amp; Exclusion Criteria</a>
+      <a href="#limitations" class="toc-link text-blue-700 hover:underline">7. Limitations &amp; Challenges</a>
+      <a href="#organization" class="toc-link text-blue-700 hover:underline">4. How Monitoring Is Organized in Practice</a>
+      <a href="#references" class="toc-link text-blue-700 hover:underline">8. Source Documents</a>
+    </div>
+  </div>
+</nav>
+
+<main class="max-w-6xl mx-auto px-6 pb-16">
+
+<!-- ============================================================ -->
+<!-- SECTION 1: BENEFITS -->
+<!-- ============================================================ -->
+<section id="benefits" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">✅</span> 1. Benefits of Telemonitoring in COPD
+  </h2>
+  <p class="text-gray-600 mb-6">Evidence is mixed but shows clear benefits in specific domains — particularly hospitalizations, ED visits, and costs — especially when interventions are multi-component and last ≥12 months.</p>
+
+  <!-- KEY STATS -->
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+    <div class="stat-card rounded-xl p-5 card-hover">
+      <p class="text-xs font-semibold text-blue-600 uppercase tracking-wide">Hospital Readmissions</p>
+      <p class="text-3xl font-bold text-gray-900 mt-1">−26%</p>
+      <p class="text-xs text-gray-500 mt-1">RR 0.74, P=0.006 <span class="ref-tag">Lu 2021 Meta</span></p>
+    </div>
+    <div class="stat-card rounded-xl p-5 card-hover">
+      <p class="text-xs font-semibold text-blue-600 uppercase tracking-wide">ED Visits</p>
+      <p class="text-3xl font-bold text-gray-900 mt-1">−73%</p>
+      <p class="text-xs text-gray-500 mt-1">OR 0.27 <span class="ref-tag">McLean Cochrane</span></p>
+    </div>
+    <div class="success-card rounded-xl p-5 card-hover">
+      <p class="text-xs font-semibold text-green-700 uppercase tracking-wide">All-Cause Hospitalizations</p>
+      <p class="text-3xl font-bold text-gray-900 mt-1">−65%</p>
+      <p class="text-xs text-gray-500 mt-1">P&lt;0.001 <span class="ref-tag">Polsky / Spire Health</span></p>
+    </div>
+    <div class="success-card rounded-xl p-5 card-hover">
+      <p class="text-xs font-semibold text-green-700 uppercase tracking-wide">Mortality</p>
+      <p class="text-3xl font-bold text-gray-900 mt-1">−29%</p>
+      <p class="text-xs text-gray-500 mt-1">OR 0.71 (0.54–0.93), P=0.01 <span class="ref-tag">Lu 2021 Meta</span></p>
+    </div>
+  </div>
+
+  <!-- DETAILED BENEFITS TABLE -->
+  <div class="bg-white rounded-xl shadow-sm border overflow-x-auto">
+    <table class="table table-sm w-full">
+      <thead>
+        <tr class="bg-blue-50">
+          <th class="font-semibold text-gray-800">Outcome</th>
+          <th class="font-semibold text-gray-800">Finding</th>
+          <th class="font-semibold text-gray-800">Study</th>
+          <th class="font-semibold text-gray-800 text-center">Direction</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Hospitalizations Positive -->
+        <tr><td colspan="4" class="bg-gray-50 font-bold text-gray-700 text-xs uppercase tracking-wider">Hospitalizations &amp; Readmissions</td></tr>
+        <tr>
+          <td>COPD-related readmissions</td>
+          <td>RR 0.74 (P=0.006); longer trials ≥12mo: RR 0.87</td>
+          <td><span class="ref-tag">Lu 2021 Meta-analysis, 17 RCTs</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>COPD readmissions at 26 weeks</td>
+          <td>HR 0.42 (95% CI 0.21–0.82)</td>
+          <td><span class="ref-tag">Janjua 2021 Cochrane</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>All-cause hospitalizations</td>
+          <td>65% reduction (1.09 → 0.38/patient/year, P&lt;0.001)</td>
+          <td><span class="ref-tag">Polsky 2024 / Spire Health</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Rehospitalizations (prior hospitalized)</td>
+          <td>53% reduction, IRR 0.46 (P=0.017); LOS 1.0 vs 4.0 days</td>
+          <td><span class="ref-tag">Walker 2018 CHROMED</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Hospitalizations for AECOPD</td>
+          <td>15.8% vs 44.3% (OR 0.23, P&lt;0.001)</td>
+          <td><span class="ref-tag">Kaddoussi 2024 IMTEC Tunisia</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>≥1 respiratory hospitalization</td>
+          <td>RR 0.55; exacerbation duration shortened 8.1 vs 9.5 days</td>
+          <td><span class="ref-tag">Lenferink 2019 COPE-III</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>LOS reduction</td>
+          <td>33.7% reduction (7.3 → 4.9 days)</td>
+          <td><span class="ref-tag">HOCH Switzerland DUF</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>COPD admissions (primary outcome)</td>
+          <td>No difference: 1.2 vs 1.1 admissions; 362 vs 361 days to first</td>
+          <td><span class="ref-tag">Pinnock 2013 TELESCOT</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-neutral font-bold">⊘ Neutral</span></td>
+        </tr>
+        <tr>
+          <td>All-cause admissions (long-term)</td>
+          <td>IRR 1.09, not significant</td>
+          <td><span class="ref-tag">van der Burg 2024 Netherlands</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-neutral font-bold">⊘ Neutral</span></td>
+        </tr>
+
+        <!-- ED Visits -->
+        <tr><td colspan="4" class="bg-gray-50 font-bold text-gray-700 text-xs uppercase tracking-wider">Emergency Department Visits</td></tr>
+        <tr>
+          <td>ED visits (12 months)</td>
+          <td>OR 0.27 (95% CI 0.11–0.66)</td>
+          <td><span class="ref-tag">McLean 2012 Cochrane</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>ED visits for AECOPD</td>
+          <td>7% vs 35.8% (OR 0.13, P&lt;0.001) — 5-fold reduction</td>
+          <td><span class="ref-tag">Kaddoussi 2024 IMTEC</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>All-cause ER visits</td>
+          <td>44.3% decrease (P&lt;0.001)</td>
+          <td><span class="ref-tag">Polsky 2024 / Spire Health</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+
+        <!-- Mortality -->
+        <tr><td colspan="4" class="bg-gray-50 font-bold text-gray-700 text-xs uppercase tracking-wider">Mortality</td></tr>
+        <tr>
+          <td>All-cause mortality</td>
+          <td>OR 0.71 (0.54–0.93), P=0.01</td>
+          <td><span class="ref-tag">Lu 2021 Meta-analysis</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Mortality (46% reduction)</td>
+          <td>OR 0.54</td>
+          <td><span class="ref-tag">Steventon WSD 2019</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Mortality</td>
+          <td>1.8% vs 5.7% (OR 0.29)</td>
+          <td><span class="ref-tag">Kaddoussi 2024 IMTEC</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Mortality</td>
+          <td>OR 0.99–1.05 across multiple analyses</td>
+          <td><span class="ref-tag">Janjua 2021 Cochrane</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-neutral font-bold">⊘ Neutral</span></td>
+        </tr>
+
+        <!-- QoL -->
+        <tr><td colspan="4" class="bg-gray-50 font-bold text-gray-700 text-xs uppercase tracking-wider">Quality of Life</td></tr>
+        <tr>
+          <td>SGRQ score improvement</td>
+          <td>MD −6.57 points (clinically significant ≥4 pts)</td>
+          <td><span class="ref-tag">McLean 2012 Cochrane</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>SGRQ improvement (meta)</td>
+          <td>MD −3.72, P=0.04</td>
+          <td><span class="ref-tag">Lu 2021 Meta-analysis</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>CAT score (3 months)</td>
+          <td>Adjusted MD −3.8 (P=0.004)</td>
+          <td><span class="ref-tag">Gkini 2024 COPDPredict</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+
+        <!-- Costs -->
+        <tr><td colspan="4" class="bg-gray-50 font-bold text-gray-700 text-xs uppercase tracking-wider">Cost Savings</td></tr>
+        <tr>
+          <td>Net savings per patient/year</td>
+          <td>$2,931 per person; total $112,439 for cohort</td>
+          <td><span class="ref-tag">de San Miguel 2013 Australia</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Annualized cost savings</td>
+          <td>€1,712 (27% lower); patients with prior hosp: €4,147 vs €6,949</td>
+          <td><span class="ref-tag">Walker 2018 CHROMED</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Healthcare cost reduction</td>
+          <td>54% lower costs (exp(B) = 0.46)</td>
+          <td><span class="ref-tag">van der Burg 2024 Netherlands</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+        <tr>
+          <td>Eliminating ≥2 exacerbations/year</td>
+          <td>Saves $5,125 direct COPD costs; $13,296 if all eliminated</td>
+          <td><span class="ref-tag">Polsky 2024 Economic Analysis</span></td>
+          <td class="text-center"><span class="badge badge-sm badge-positive font-bold">✓ Positive</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mt-4 p-4 bg-blue-50 rounded-lg border border-blue-200 text-sm text-blue-800">
+    <strong>⚡ Key Insight:</strong> Multi-component interventions (monitoring + education + action plans + nurse support) and longer durations (≥12 months) consistently yield better outcomes than monitoring technology alone.
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 2: WHICH PATIENTS BENEFIT MOST -->
+<!-- ============================================================ -->
+<section id="patients" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">👤</span> 2. Which Patients Benefit Most?
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="success-card rounded-xl p-6">
+      <h3 class="font-bold text-green-800 text-lg mb-3">✅ Optimal Patient Profile</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-start gap-2">
+          <span class="text-green-600 font-bold mt-0.5">●</span>
+          <span><strong>History of exacerbations/hospitalizations</strong> — Patients with ≥1 COPD hospitalization in the past 12–36 months show the greatest benefit. <span class="ref-tag">Walker 2018</span> <span class="ref-tag">Lu 2021</span></span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-green-600 font-bold mt-0.5">●</span>
+          <span><strong>Frequent exacerbators</strong> (≥2 events/year) — 100% of frequent admitters (≥3 prior) experienced reduction in hospitalization with RPM. <span class="ref-tag">Polsky 2024</span></span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-green-600 font-bold mt-0.5">●</span>
+          <span><strong>Moderate-to-Very Severe COPD</strong> — GOLD Stages II–IV (FEV1 &lt;80% predicted, especially ≤30%). <span class="ref-tag">Multiple RCTs</span></span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-green-600 font-bold mt-0.5">●</span>
+          <span><strong>Patients with comorbidities</strong> — Concurrent CHF, IHD, or diabetes amplify benefit from multiparameter monitoring. <span class="ref-tag">Walker 2018</span> <span class="ref-tag">Lenferink 2019</span></span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-green-600 font-bold mt-0.5">●</span>
+          <span><strong>Post-discharge window</strong> — Starting RPM immediately after hospital discharge maximizes motivation and catches peak readmission risk. <span class="ref-tag">Gkini 2024</span></span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="warning-card rounded-xl p-6">
+      <h3 class="font-bold text-amber-800 text-lg mb-3">⚠️ Patients Who May Not Benefit</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-start gap-2">
+          <span class="text-amber-600 font-bold mt-0.5">●</span>
+          <span><strong>Mild COPD without exacerbation history</strong> — Baseline event rates are too low for monitoring to show a meaningful effect</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-amber-600 font-bold mt-0.5">●</span>
+          <span><strong>Patients with severe cognitive impairment</strong> — Unable to use devices or respond to action plans (MMSE &lt;24)</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-amber-600 font-bold mt-0.5">●</span>
+          <span><strong>Patients with very low digital literacy</strong> — Unless passive/contactless monitoring is available</span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-amber-600 font-bold mt-0.5">●</span>
+          <span><strong>End-of-life patients</strong> — Life expectancy &lt;6 months; palliative focus preferred</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 3: INCLUSION & EXCLUSION CRITERIA -->
+<!-- ============================================================ -->
+<section id="inclusion" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">📋</span> 3. Inclusion &amp; Exclusion Criteria (Across Studies)
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <div class="bg-white rounded-xl shadow-sm border p-6">
+      <h3 class="font-bold text-green-700 text-lg mb-3">✅ Typical Inclusion Criteria</h3>
+      <ul class="space-y-2 text-sm">
+        <li>✓ Confirmed COPD diagnosis (spirometry: FEV1/FVC &lt;0.70)</li>
+        <li>✓ Age ≥40 years (some studies ≥60)</li>
+        <li>✓ GOLD Stage II–IV (moderate to very severe)</li>
+        <li>✓ ≥1 COPD-related hospitalization or ER visit in prior 12–36 months</li>
+        <li>✓ Smoking history ≥10 pack-years</li>
+        <li>✓ Stable on current medications for ≥4 weeks</li>
+        <li>✓ Access to landline/internet/mobile phone</li>
+        <li>✓ Able to understand and use monitoring equipment</li>
+        <li>✓ Written informed consent</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-xl shadow-sm border p-6">
+      <h3 class="font-bold text-red-700 text-lg mb-3">✗ Typical Exclusion Criteria</h3>
+      <ul class="space-y-2 text-sm">
+        <li>✗ Primary diagnosis of asthma or bronchiectasis</li>
+        <li>✗ Cognitive impairment (MMSE &lt;24) or dementia</li>
+        <li>✗ Severe visual, motor, or physical impairment limiting device use</li>
+        <li>✗ Life expectancy &lt;6–12 months</li>
+        <li>✗ Uncontrolled psychiatric conditions</li>
+        <li>✗ Active malignancy or terminal illness</li>
+        <li>✗ Current participation in pulmonary rehabilitation programs (some studies)</li>
+        <li>✗ Long-term care facility residents (some studies)</li>
+        <li>✗ No access to telephone/internet connectivity</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 4: PRACTICAL ORGANIZATION -->
+<!-- ============================================================ -->
+<section id="organization" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">⚙️</span> 4. How Monitoring Is Organized in Practice
+  </h2>
+
+  <!-- WORKFLOW -->
+  <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+    <h3 class="font-bold text-gray-800 text-lg mb-4">Clinical Workflow Overview</h3>
+    <div class="flex flex-col md:flex-row gap-4 items-stretch">
+      <div class="flex-1 bg-blue-50 rounded-lg p-4 text-center border border-blue-200">
+        <div class="text-3xl mb-2">📱</div>
+        <h4 class="font-bold text-blue-800 text-sm">1. Daily Measurement</h4>
+        <p class="text-xs text-gray-600 mt-1">Patient takes readings each morning using home devices (pulse oximeter, spirometer, symptom questionnaire). Some use passive wearables/contactless sensors.</p>
+      </div>
+      <div class="flex items-center text-2xl text-blue-400 hidden md:flex">→</div>
+      <div class="flex-1 bg-blue-50 rounded-lg p-4 text-center border border-blue-200">
+        <div class="text-3xl mb-2">📡</div>
+        <h4 class="font-bold text-blue-800 text-sm">2. Data Transmission</h4>
+        <p class="text-xs text-gray-600 mt-1">Data transmitted via Bluetooth/WiFi/cellular to a secure cloud platform. Automated algorithms analyze data against personalized baseline thresholds.</p>
+      </div>
+      <div class="flex items-center text-2xl text-blue-400 hidden md:flex">→</div>
+      <div class="flex-1 bg-blue-50 rounded-lg p-4 text-center border border-blue-200">
+        <div class="text-3xl mb-2">🚦</div>
+        <h4 class="font-bold text-blue-800 text-sm">3. Traffic Light Triage</h4>
+        <p class="text-xs text-gray-600 mt-1"><strong>Green</strong> = Normal · <strong>Yellow</strong> = Caution/missing data · <strong>Red</strong> = Alert requiring clinical action. Personalized to 2 SD from patient baseline.</p>
+      </div>
+      <div class="flex items-center text-2xl text-blue-400 hidden md:flex">→</div>
+      <div class="flex-1 bg-blue-50 rounded-lg p-4 text-center border border-blue-200">
+        <div class="text-3xl mb-2">👩‍⚕️</div>
+        <h4 class="font-bold text-blue-800 text-sm">4. Clinical Response</h4>
+        <p class="text-xs text-gray-600 mt-1">Nurse/physician contacts patient within 4–48 hours of alert. Uses standardized 5-question script. Initiates treatment, adjusts action plan, or dispatches emergency services.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEVICES TABLE -->
+  <div class="bg-white rounded-xl shadow-sm border overflow-x-auto mb-6">
+    <h3 class="font-bold text-gray-800 text-lg p-4 pb-2">Devices &amp; Technologies Used</h3>
+    <table class="table table-sm w-full">
+      <thead>
+        <tr class="bg-gray-50">
+          <th>Category</th>
+          <th>Devices / Platforms</th>
+          <th>What They Measure</th>
+        </tr>
+      </thead>
+      <tbody class="text-sm">
+        <tr>
+          <td class="font-semibold">Pulse Oximeters</td>
+          <td>Nonin, Cloud DX, standard finger oximeters</td>
+          <td>SpO2, heart rate</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Smart Spirometers</td>
+          <td>AioCare, Spirobank, microLoop, electronRx (smartphone camera AI)</td>
+          <td>FEV1, FVC, PEF, FEV1/FVC ratio</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">FOT Devices</td>
+          <td>RESMON PRO (Forced Oscillation Technique)</td>
+          <td>Respiratory reactance, resistance, airway mechanics</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Wearable Biosensors</td>
+          <td>Spire Health (undergarment sensors), Frontier X2 (chest strap), AcuPebble RE100 (neck acoustic)</td>
+          <td>Continuous RR, HR, HRV, respiratory waveform, acoustic airflow</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Contactless Sensors</td>
+          <td>DistaSense™ (under-mattress pad), Sleepiz (radar)</td>
+          <td>Overnight HR, RR, restlessness, motion — zero patient effort</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Smart Inhalers</td>
+          <td>PARI Connect, Propeller sensors</td>
+          <td>Inhalation flow, technique quality, daily usage, medication adherence</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Digital Platforms &amp; Apps</td>
+          <td>Benecura, Clinitouch, Lenus, myCOPD, COPDPredict™, Prevexair</td>
+          <td>Symptom diaries, CAT/EXACT scores, education, action plans</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Environmental Sensors</td>
+          <td>Personal air pollution monitors (PM1, PM2.5, NO)</td>
+          <td>Personal pollutant exposure linked to symptom worsening</td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Vitals Hub</td>
+          <td>HealthHUB, Docobo, tablets with Bluetooth peripherals</td>
+          <td>BP, weight, temperature + aggregation of all sensor data</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- STAFFING -->
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="bg-white rounded-xl shadow-sm border p-5">
+      <h3 class="font-bold text-gray-800 mb-2">👩‍⚕️ Staffing Model</h3>
+      <ul class="text-sm space-y-1.5">
+        <li>• <strong>Respiratory nurses / case managers</strong> review dashboard alerts asynchronously</li>
+        <li>• <strong>GPs or pulmonologists</strong> handle escalations</li>
+        <li>• In Portugal study: 55/60 consultations triggered by algorithm, not patient request</li>
+        <li>• Spire Health: RT/RN mandates risk assessment call within 24–48h of notification</li>
+        <li>• HOCH Switzerland: DUF saved 446 outpatient consults/year, gained 308 physician hours</li>
+      </ul>
+    </div>
+    <div class="bg-white rounded-xl shadow-sm border p-5">
+      <h3 class="font-bold text-gray-800 mb-2">⏰ Baseline &amp; Frequency</h3>
+      <ul class="text-sm space-y-1.5">
+        <li>• <strong>Personalized baseline:</strong> 5–7 stable days to build individual thresholds</li>
+        <li>• <strong>Daily measurement</strong> is the standard for most RPM programs</li>
+        <li>• Passive/contactless systems run <strong>continuously</strong> (overnight RR/HR)</li>
+        <li>• Post-discharge programs: 15–20 min weekly phone calls for 1–2 months</li>
+        <li>• Spire Health achieved <strong>88.6% daily adherence</strong> over 12 months with passive wearables</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 5: EXACERBATION PREDICTION -->
+<!-- ============================================================ -->
+<section id="prediction" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">🔮</span> 5. Exacerbation Prediction — How Many Days Early?
+  </h2>
+  <p class="text-gray-600 mb-6">Modern monitoring systems can predict exacerbations <strong>1 to 5 days before clinical onset</strong>, with machine learning approaches achieving the longest lead times. The key challenge remains balancing early detection with acceptable false-positive rates.</p>
+
+  <!-- PREDICTION TIMELINE -->
+  <div class="bg-white rounded-xl shadow-sm border overflow-x-auto mb-6">
+    <h3 class="font-bold text-gray-800 text-lg p-4 pb-2">Prediction Timeline — Days Before Exacerbation Onset</h3>
+    <table class="table table-sm w-full">
+      <thead>
+        <tr class="bg-purple-50">
+          <th class="font-semibold">Method / Technology</th>
+          <th class="font-semibold text-center">Days Early</th>
+          <th class="font-semibold text-center">Sensitivity</th>
+          <th class="font-semibold text-center">Specificity</th>
+          <th class="font-semibold text-center">AUC / Accuracy</th>
+          <th class="font-semibold">Study</th>
+        </tr>
+      </thead>
+      <tbody class="text-sm">
+        <tr class="bg-green-50">
+          <td class="font-semibold">DistaSense™ Under-Mattress Pad (CatBoost ML)</td>
+          <td class="text-center font-bold text-green-700">5 days</td>
+          <td class="text-center">86%</td>
+          <td class="text-center">95%</td>
+          <td class="text-center">PPV 25%, NPV 99%</td>
+          <td><span class="ref-tag">Detect-Ex 2025 ERS</span></td>
+        </tr>
+        <tr class="bg-green-50">
+          <td class="font-semibold">PNN Classifier — Daily Symptom Questionnaire (AQCE)</td>
+          <td class="text-center font-bold text-green-700">4.8 ± 1.8 days</td>
+          <td class="text-center">80.5%</td>
+          <td class="text-center">94.3%</td>
+          <td class="text-center">Acc 88.3%, PPV 91.7%</td>
+          <td><span class="ref-tag">Fernández-Granero 2015</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">FOT Reactance Variability (SDXinsp)</td>
+          <td class="text-center font-bold text-blue-700">3 days</td>
+          <td class="text-center">—</td>
+          <td class="text-center">—</td>
+          <td class="text-center">Acc 72%, P=0.01</td>
+          <td><span class="ref-tag">Zimmermann / Early Detection Review</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">CHROMED FOT Algorithm (10-day window)</td>
+          <td class="text-center font-bold text-blue-700">≤14 days</td>
+          <td class="text-center">48% of admissions preceded by alert</td>
+          <td class="text-center">—</td>
+          <td class="text-center">r≥0.4 trend threshold</td>
+          <td><span class="ref-tag">Walker 2018 CHROMED</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Sleepiz Contactless Radar (overnight HR/RR)</td>
+          <td class="text-center font-bold text-blue-700">2 days</td>
+          <td class="text-center">—</td>
+          <td class="text-center">—</td>
+          <td class="text-center">RR +2.5 bpm, HR +10 bpm</td>
+          <td><span class="ref-tag">RPM Wearable Review 2023</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">CERT Checklist (5 items, at bedside)</td>
+          <td class="text-center font-bold text-blue-700">1 day</td>
+          <td class="text-center">83%</td>
+          <td class="text-center">86%</td>
+          <td class="text-center">AUC 0.86</td>
+          <td><span class="ref-tag">Gloeckl 2025 Respirology</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">EXACT Diary (14 items)</td>
+          <td class="text-center font-bold text-blue-700">1 day</td>
+          <td class="text-center">80%</td>
+          <td class="text-center">75%</td>
+          <td class="text-center">AUC 0.74 (ns at Day −1)</td>
+          <td><span class="ref-tag">Gloeckl 2025 Respirology</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">EXACT Diary (Day of Diagnosis)</td>
+          <td class="text-center font-bold">Day 0</td>
+          <td class="text-center">87%</td>
+          <td class="text-center">93%</td>
+          <td class="text-center">AUC 0.90</td>
+          <td><span class="ref-tag">Gloeckl 2025 Respirology</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Personal Air Pollution Sensors (PLCA-LDS-3D)</td>
+          <td class="text-center font-bold text-blue-700">1 day</td>
+          <td class="text-center">—</td>
+          <td class="text-center">—</td>
+          <td class="text-center">F1 19% (exac), 32% overall</td>
+          <td><span class="ref-tag">Kolozali 2023</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">Biomarker: Serum Amyloid A (SAA)</td>
+          <td class="text-center font-bold text-orange-700">8–12 hours</td>
+          <td class="text-center">High</td>
+          <td class="text-center">High</td>
+          <td class="text-center">Peaks acutely with inflammation</td>
+          <td><span class="ref-tag">Early Identification Review 2025</span></td>
+        </tr>
+        <tr>
+          <td class="font-semibold">BREATH-TRACHER 2 (Frontier X2 wearable)</td>
+          <td class="text-center font-bold text-purple-700">7 days (target)</td>
+          <td class="text-center">—</td>
+          <td class="text-center">—</td>
+          <td class="text-center">Protocol stage (CUSUM analysis)</td>
+          <td><span class="ref-tag">Toprak 2025 Protocol</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="bg-purple-50 rounded-xl p-5 border border-purple-200">
+      <h3 class="font-bold text-purple-800 mb-2">🧠 Best Prediction Methods</h3>
+      <ul class="text-sm space-y-2">
+        <li><strong>Machine Learning on passive overnight monitoring</strong> (DistaSense: 5 days, 86% sens, 95% spec) — requires zero patient effort</li>
+        <li><strong>AI-driven daily symptom questionnaires</strong> (PNN/AQCE: 4.8 days, 80.5% sens) — no physiological sensors needed</li>
+        <li><strong>CERT 5-item checklist</strong> (1 day, AUC 0.86) — superior to the 14-item EXACT diary for day-before prediction</li>
+        <li><strong>FOT lung mechanics</strong> (3 days ahead) — detects airway narrowing before symptoms</li>
+      </ul>
+    </div>
+    <div class="warning-card rounded-xl p-5">
+      <h3 class="font-bold text-amber-800 mb-2">⚠️ Key Challenge: Unreported Exacerbations</h3>
+      <p class="text-sm">Patients fail to report <strong>40–90%</strong> of exacerbations on their own. In the ATTAIN study, only <strong>34.8%</strong> of physician-treated events met EXACT criteria. In the FORWARD study, <strong>23%</strong> of treated exacerbations showed <em>no</em> EXACT score deterioration. Automated monitoring catches what patients miss.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 6: MONITORING PARAMETERS -->
+<!-- ============================================================ -->
+<section id="parameters" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">📊</span> 6. What Must Be Monitored to Prevent/Detect Exacerbations?
+  </h2>
+  <p class="text-gray-600 mb-6">Parameters are ranked by their predictive value based on the evidence reviewed. The combination of subjective symptom tracking with objective physiological monitoring provides the best early warning.</p>
+
+  <div class="space-y-4">
+    <!-- Rank 1 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-red-100 text-red-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">1</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Continuous Respiratory Rate (especially overnight)</h4>
+        <p class="text-sm text-gray-600 mt-1">Universally cited as the <strong>earliest and most sensitive physiological predictor</strong>. Isolated RR increases appear up to 5 days before exacerbation. Overnight RR removes daytime variability noise. Detectable via under-mattress sensors, radar, wearables.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Spire Health</span><span class="ref-tag">DistaSense</span><span class="ref-tag">Sleepiz</span><span class="ref-tag">AcuPebble</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 2 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-orange-100 text-orange-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">2</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Patient-Reported Symptoms (structured daily diary)</h4>
+        <p class="text-sm text-gray-600 mt-1">When aggregated by AI, symptom questionnaires alone achieved <strong>88.3% accuracy 4.8 days early</strong> without any physiological sensors. Key symptoms: <strong>dyspnea, sputum purulence/volume, cough severity, wheezing, fatigue</strong>. The CERT 5-item checklist (breathlessness, sputum color, sputum amount, cough, overall feeling) outperformed the 14-item EXACT for early prediction (AUC 0.86 vs 0.74 one day before).</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Fernández-Granero</span><span class="ref-tag">Gloeckl 2025</span><span class="ref-tag">Mackay 2018</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 3 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-yellow-100 text-yellow-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">3</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Heart Rate &amp; Heart Rate Variability (HR/HRV)</h4>
+        <p class="text-sm text-gray-600 mt-1">HR jumps of ~10 bpm detected 48 hours before exacerbation (Sleepiz radar). Exacerbating patients show higher HR variability but lower complexity. Continuous ECG monitoring (Frontier X2) is targeting 7-day prediction windows via CUSUM analysis of HRV changes.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Sleepiz</span><span class="ref-tag">BREATH-TRACHER 2</span><span class="ref-tag">AcuPebble</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 4 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-blue-100 text-blue-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">4</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Lung Mechanics — FOT Reactance / Spirometry</h4>
+        <p class="text-sm text-gray-600 mt-1">Forced Oscillation Technique (FOT) detects airway narrowing <strong>3 days before</strong> symptomatic exacerbation via increased variability of inspiratory reactance (SDXinsp). Standard spirometry (FEV1, PEF) is essential for baselines but changes <strong>too late</strong> in most patients to be useful for early prediction.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">CHROMED / Walker</span><span class="ref-tag">Zimmermann</span><span class="ref-tag">PANACEA ATS</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 5 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-teal-100 text-teal-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">5</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Oxygen Saturation (SpO2)</h4>
+        <p class="text-sm text-gray-600 mt-1">Catches silent hypoxemia, but changes <strong>late</strong> in the exacerbation course. Most useful as a safety net rather than early predictor. Continuous overnight SpO2 monitoring may offer earlier signals. Important caveat: documented racial bias in pulse oximetry (overestimates in darker skin pigmentation).</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">PANACEA ATS</span><span class="ref-tag">Pinnock 2013</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 6 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-indigo-100 text-indigo-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">6</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Physical Activity &amp; Movement</h4>
+        <p class="text-sm text-gray-600 mt-1">Step count and activity levels <strong>drop significantly ~2 weeks</strong> during exacerbations. Accelerometers and movement sensors provide complementary data for ML models. The DistaSense pad tracks restlessness and motion overnight as key input features.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Detect-Ex</span><span class="ref-tag">RPM Wearable Review</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 7 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-gray-100 text-gray-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">7</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Biomarkers (CRP, SAA, PCT, fibrinogen, eosinophils)</h4>
+        <p class="text-sm text-gray-600 mt-1">Crucial for differentiating true exacerbations from "bad days." <strong>Serum Amyloid A (SAA)</strong> peaks within 8–12 hours — faster than CRP. <strong>Procalcitonin (PCT)</strong> at cutoff 0.07 ng/mL differentiates severity (82% sensitivity, 91% specificity). Currently not feasible for daily home monitoring, but blood CRP "further enhances predictive ability" when combined with device data.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Early Identification Review 2025</span><span class="ref-tag">COPDPredict</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 8 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-gray-100 text-gray-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">8</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Environmental Pollutants &amp; Temperature</h4>
+        <p class="text-sm text-gray-600 mt-1">Personal air pollution exposure (PM1, PM2.5, NO) predicted symptom worsening with accuracy comparable to peak flow measurements (&lt;1% difference). Temperature and body weight are standard in multi-parameter hubs for tracking comorbid cardiac risk.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">Kolozali 2023</span><span class="ref-tag">Multiple vitals studies</span></div>
+      </div>
+    </div>
+
+    <!-- Rank 9 -->
+    <div class="bg-white rounded-xl shadow-sm border p-5 flex items-start gap-4">
+      <div class="bg-gray-100 text-gray-700 font-bold rounded-full w-10 h-10 flex items-center justify-center shrink-0 text-lg">9</div>
+      <div class="flex-1">
+        <h4 class="font-bold text-gray-900">Medication Adherence (Smart Inhalers)</h4>
+        <p class="text-sm text-gray-600 mt-1">Digital inhaler monitoring (PARI Connect) improved adherence by <strong>30%</strong>. Every <strong>10% increase in adherence</strong> reduced exacerbation risk by <strong>9%</strong>. Rescue inhaler overuse is an early behavioral signal of deterioration.</p>
+        <div class="flex gap-2 mt-2 flex-wrap"><span class="ref-tag">RPM Wearable Review 2023</span><span class="ref-tag">Early Detection Review</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 7: LIMITATIONS -->
+<!-- ============================================================ -->
+<section id="limitations" class="mb-16">
+  <h2 class="text-2xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+    <span class="text-3xl">⚠️</span> 7. Limitations &amp; Challenges
+  </h2>
+
+  <div class="grid md:grid-cols-2 gap-4">
+    <div class="danger-card rounded-xl p-5">
+      <h4 class="font-bold text-red-800">🔬 Mixed Primary Evidence</h4>
+      <p class="text-sm mt-1">Several large RCTs (Pinnock 2013, Cochrane 2021) found <strong>no significant improvement</strong> in all-cause mortality, overall QoL, or total hospital admissions vs. usual care. Evidence quality is repeatedly rated "low" to "very low."</p>
+    </div>
+    <div class="danger-card rounded-xl p-5">
+      <h4 class="font-bold text-red-800">📢 Alert Fatigue &amp; Staff Burden</h4>
+      <p class="text-sm mt-1">In Pinnock 2013: monitoring 97 patients generated <strong>2,441 alerts → 2,326 phone calls + 113 home visits</strong> (~25 contacts/patient/year). Low algorithm specificity increases administrative workload rather than reducing it.</p>
+    </div>
+    <div class="warning-card rounded-xl p-5">
+      <h4 class="font-bold text-amber-800">⏰ Late Physiological Changes</h4>
+      <p class="text-sm mt-1">Standard parameters (SpO2, HR, FEV1, temperature) often change <strong>too late</strong> in the exacerbation course to be effective early predictors, generating false alarms and over-treatment of normal "bad days."</p>
+    </div>
+    <div class="warning-card rounded-xl p-5">
+      <h4 class="font-bold text-amber-800">📱 Digital Divide &amp; Compliance</h4>
+      <p class="text-sm mt-1">Elderly patients struggle with digital literacy, vision/motor constraints. Missing data is common (11–14% of days in CHROMED). Pulse oximetry has documented <strong>racial bias</strong> overestimating SpO2 in darker skin.</p>
+    </div>
+    <div class="warning-card rounded-xl p-5">
+      <h4 class="font-bold text-amber-800">😰 Psychological Burden</h4>
+      <p class="text-sm mt-1">Some studies (Lenferink 2019) found that continuous daily tracking actually <strong>worsened patients' emotional QoL</strong> due to heightened anxiety ("oversurveillance" effect).</p>
+    </div>
+    <div class="warning-card rounded-xl p-5">
+      <h4 class="font-bold text-amber-800">🔀 Confounded Interventions</h4>
+      <p class="text-sm mt-1">Most trials bundle technology with enhanced education, action plans, and additional clinical contacts — making it <strong>impossible to isolate the true effect</strong> of the technology alone. Blinding is inherently impossible.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<!-- SECTION 8: SOURCE DOCUMENTS -->
+<!-- ============================================================ -->
+<section id="references" class="mb-8">
+  <h2 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+    <span class="text-3xl">📚</span> 8. Source Documents
+  </h2>
+  <div class="bg-white rounded-xl shadow-sm border overflow-x-auto">
+    <table class="table table-xs w-full">
+      <thead>
+        <tr class="bg-gray-50">
+          <th>#</th>
+          <th>Study</th>
+          <th>Type</th>
+          <th>Key Contribution</th>
+        </tr>
+      </thead>
+      <tbody class="text-xs">
+        <tr><td>1</td><td>Lu et al. 2021 (Meta-analysis, 17 RCTs, N=3,001)</td><td>Meta-analysis</td><td>Reduced readmissions RR 0.74, mortality OR 0.71</td></tr>
+        <tr><td>2</td><td>Janjua et al. 2021 Cochrane (29 RCTs, N=5,654)</td><td>Systematic review</td><td>Telehealth may reduce readmissions; little effect on mortality/QoL</td></tr>
+        <tr><td>3</td><td>McLean et al. 2012 Cochrane (10 RCTs, N=1,004)</td><td>Systematic review</td><td>ED visits OR 0.27; QoL SGRQ −6.57 points</td></tr>
+        <tr><td>4</td><td>Pinnock et al. 2013 TELESCOT (N=256, UK)</td><td>RCT</td><td>No benefit on admissions/QoL; highlighted false alerts problem</td></tr>
+        <tr><td>5</td><td>Walker et al. 2018 CHROMED (N=312, 5 countries)</td><td>RCT</td><td>53% rehospitalization reduction; FOT-based prediction</td></tr>
+        <tr><td>6</td><td>Kaddoussi et al. 2024 IMTEC (N=190, Tunisia)</td><td>RCT</td><td>ED visits OR 0.13; hospitalizations OR 0.23</td></tr>
+        <tr><td>7</td><td>Polsky et al. 2024 / Spire Health (N=126, USA)</td><td>Observational</td><td>65% hospitalization reduction; 88.6% daily adherence</td></tr>
+        <tr><td>8</td><td>Lenferink et al. 2019 COPE-III (N=201, 3 countries)</td><td>RCT</td><td>Reduced respiratory hospitalizations RR 0.55; action plans for comorbid patients</td></tr>
+        <tr><td>9</td><td>Nagase et al. 2022 (19 studies, N=3,144)</td><td>Systematic review</td><td>RHM safe but evidence quality low; regular feedback may reduce admissions</td></tr>
+        <tr><td>10</td><td>van der Burg et al. 2024 (Netherlands)</td><td>Observational</td><td>54% lower costs; no significant admission reduction</td></tr>
+        <tr><td>11</td><td>Gloeckl et al. 2025 (N=63, Germany)</td><td>Comparative</td><td>CERT &gt; EXACT for 1-day-early prediction (AUC 0.86 vs 0.74)</td></tr>
+        <tr><td>12</td><td>Fernández-Granero et al. 2015 (N=16)</td><td>Observational</td><td>4.8-day prediction via PNN symptom classifier, 88.3% accuracy</td></tr>
+        <tr><td>13</td><td>Detect-Ex / DistaSense (ERS 2025)</td><td>Observational</td><td>5-day ML prediction, 86% sensitivity, 95% specificity</td></tr>
+        <tr><td>14</td><td>Kolozali et al. 2023 (N=106)</td><td>Cohort</td><td>Environmental sensors predict symptoms 1 day ahead</td></tr>
+        <tr><td>15</td><td>Toprak et al. 2025 BREATH-TRACHER 2</td><td>Protocol</td><td>Frontier X2 wearable targeting 7-day prediction</td></tr>
+        <tr><td>16</td><td>Gkini et al. 2024 COPDPredict (Phase III)</td><td>RCT</td><td>CAT score improvement; COVID-impacted recruitment</td></tr>
+        <tr><td>17</td><td>Coutu et al. 2023 RPM/Wearable Review</td><td>Review</td><td>Comprehensive overview of RPM strategies and wearable technology</td></tr>
+        <tr><td>18</td><td>Voulgareli et al. 2025 Early Identification Review</td><td>Review</td><td>Biomarkers, telehealth tools, self-management for early identification</td></tr>
+        <tr><td>19</td><td>Zhang et al. 2023 Early Detection Review</td><td>Review</td><td>FOT, mHealth, biomarkers for exacerbation prediction</td></tr>
+        <tr><td>20</td><td>de San Miguel et al. 2013 (N=80, Australia)</td><td>RCT</td><td>$2,931/patient savings; QoL improvements</td></tr>
+        <tr><td>21</td><td>Ding et al. 2019 Digital Health Review (Australia)</td><td>Review</td><td>Comprehensive digital health landscape for COPD</td></tr>
+        <tr><td>22</td><td>Mackay et al. 2018 PRO Review</td><td>Review</td><td>EXACT/ESCO tools for exacerbation quantification</td></tr>
+        <tr><td>23</td><td>Ulyte et al. / RAND 2024 Scoping Review (UK)</td><td>Scoping review</td><td>Evidence gaps in optimal patient groups and care pathway integration</td></tr>
+        <tr><td>24</td><td>Abdullah et al. 2023 Telehealth &amp; RPM Review</td><td>Review</td><td>Overview of telehealth integration into COPD management</td></tr>
+        <tr><td>25</td><td>Khor et al. 2024 ATS/PANACEA Statement</td><td>Position statement</td><td>Home monitoring framework; pulse oximetry racial bias</td></tr>
+        <tr><td>26</td><td>HOCH Health Ostschweiz / DUF Analysis</td><td>Economic analysis</td><td>446 consults saved; 33.7% LOS reduction; CHF savings</td></tr>
+        <tr><td>27</td><td>GOLD Report 2026</td><td>Guideline</td><td>Telehealth section; 3 models of remote monitoring</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center text-xs text-gray-400 py-8 border-t">
+  <p>Generated from 27 peer-reviewed documents in the Disease/COPD library · AI Drive Document Analysis · March 2026</p>
+  <p class="mt-1">This summary is for informational purposes. Clinical decisions should be made in consultation with healthcare professionals.</p>
+</footer>
+
+</main>
+</body>
+</html>
